@@ -128,9 +128,18 @@ window.CS_MAJOR_DATA = {
                     ]
                 },
                 stage3: {
-                    available: false,
-                    unavailableReason: "等待 Stage 2 结束并公布 Stage 3 首轮对阵",
-                    firstRoundMatches: []
+                    available: true,
+                    // 按对阵图从上到下排列，左右列分别对应种子 1–8 和 9–16。
+                    firstRoundMatches: [
+                        ["MOUZ", "FUT"],
+                        ["Vitality", "G2"],
+                        ["FURIA", "Ninjas in Pyjamas"],
+                        ["Aurora", "1win"],
+                        ["Team Spirit", "Astralis"],
+                        ["BetBoom", "Nemiga"],
+                        ["Falcons", "100 Thieves"],
+                        ["Legacy", "Natus Vincere"]
+                    ]
                 }
             }
         }

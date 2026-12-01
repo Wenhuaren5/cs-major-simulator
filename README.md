@@ -31,7 +31,7 @@ CS Major Simulator 最初诞生于我对 Major Pick'Em 的一个简单想法：
 
 * Stage 1：已录入 2026 年 11 月 24 日官方首轮对阵，可直接模拟
 * Stage 2：已录入官方首轮对阵，可直接模拟
-* Stage 3：等待 Stage 2 结束并公布首轮对阵
+* Stage 3：已录入首轮对阵，可直接模拟
 
 赛事数据集中维护在 `web/js/major-data.js`。后续只需填入对应阶段的
 `firstRoundMatches`，并将 `available` 改为 `true`，首页入口就会自动开放。
